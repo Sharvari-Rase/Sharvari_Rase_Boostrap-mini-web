@@ -19,15 +19,12 @@ MindCare is a responsive web application designed to promote mental health aware
 * HTML5
 * CSS3
 * Bootstrap 5
-* JavaScript
+
 
 ## Purpose
 
 The primary objective of this project is to create awareness about mental health challenges faced by students and provide an accessible platform for information and support.
 
-## Screenshots
-
-Add project screenshots here.
 
 ## Installation
 
